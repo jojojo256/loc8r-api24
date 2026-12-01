@@ -1,6 +1,10 @@
 import mongoose from 'mongoose';
 
-const dbURI = 'mongodb://localhost/Loc8r';
+let dbURI = 'mongodb://localhost/Loc8r';
+if (process.env.NODE_ENV === 'production') {
+  dbURI = `mongodb+srv://atlasuser:${process.env.MONGODB_PASSWORD}@cluster0.dcnoayj.mongodb.net/Loc8r`;
+}
+
 mongoose.connect(dbURI);
 
 mongoose.connection.on('connected', () => {
