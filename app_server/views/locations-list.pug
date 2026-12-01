@@ -1,0 +1,21 @@
+extends layout
+
+include _includes/sharedHTMLfunctions
+
+block content
+  .row.banner
+    .col-12
+      h1
+        | Loc8r
+        small Find places to work with wifi near you!
+
+  .row
+    .col-12.col-md-8
+      app-home-list
+
+    .col-12.col-md-4
+      p.lead= sidebar
+
+block scripts
+  script(src='/build/polyfills-FFHMD2TL.js', type='module')
+  script(src='/build/main-K6BIU7LG.js', type='module')

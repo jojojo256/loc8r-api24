@@ -1,0 +1,35 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/stylesheets/bootstrap.min.css')
+    link(rel='stylesheet', href='/stylesheets/all.min.css')
+    link(rel='stylesheet', href='/stylesheets/style.css')
+    link(rel='stylesheet', href='/build/styles-5INURTSO.css')
+  body
+    include _includes/sharedHTMLfunctions
+    .navbar.navbar-default.navbar-fixed-top
+      .container
+        .navbar-header
+          a.navbar-brand(href='/') Loc8r
+          button.navbar-toggle(type='button', data-toggle='collapse', data-target='#navbar-main')
+            span.icon-bar
+            span.icon-bar
+            span.icon-bar
+        #navbar-main.navbar-collapse.collapse
+          ul.nav.navbar-nav
+            li
+              a(href='/about/') About
+
+    .container
+      block content
+
+      footer
+        .row
+          .col-12
+            small &copy; Samkeun Kim
+
+    script(src='https://code.jquery.com/jquery-3.1.1.min.js')
+    script(src='/javascripts/bootstrap.min.js')
+    script(src='/javascripts/validation.js')
+    block scripts
